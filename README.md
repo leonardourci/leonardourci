@@ -1,4 +1,4 @@
-Track your finances easily, add expenses or income in under 5s https://off-finance.com (also works 100% offline on Android)
+Track your finances easily, add expenses or income in under 5s https://off-finance.com (also works 100% offline on Android - can disable all app tracking btw)
 
 Orchestrate many agents with https://github.com/leonardourci/othrys
 
